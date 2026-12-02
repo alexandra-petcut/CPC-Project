@@ -1,0 +1,15 @@
+{
+  "MATLAB": "25.2.0.3042426 (R2025b) Update 1",
+  "nivel_final_5V_cm": 10.498405564990351,
+  "debit_intrare_final_cm3s": 29.181188587757546,
+  "debit_iesire_final_cm3s": 29.161118818800809,
+  "curent_final_A": 0.52480118806354181,
+  "randament_final": 0.02567944595722664,
+  "tensiune_motor_final_V": 11,
+  "nivel_final_5_5V_cm": 12.989248025342599,
+  "eroare_maxima_nivel_fata_ODE_cm": 9.8362539216294287E-7,
+  "test_zero": "PASS",
+  "structura_conforma_figurilor": "PASS",
+  "schema_test_cu_traductor": "PASS",
+  "compilare_fara_bucle_algebrice": "PASS"
+}

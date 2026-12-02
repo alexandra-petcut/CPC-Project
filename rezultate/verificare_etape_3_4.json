@@ -1,0 +1,15 @@
+{
+  "identificare_si_comparatie": "PASS",
+  "PI_referinta_crescatoare": "PASS",
+  "PI_referinta_descrescatoare": "PASS",
+  "PI_referinta_constanta": "PASS",
+  "eroare_maxima_model_relativa": 0.0045566359100323046,
+  "nivel_final_PI_cm": 13.000000418613077,
+  "eroare_finala_PI_cm": -4.1861307664703418E-7,
+  "comanda_initiala_V": 5,
+  "comanda_minima_V": 5,
+  "comanda_maxima_V": 6.9786935475978211,
+  "comanda_finala_V": 5.49790853672764,
+  "stabilizare_2procente_s": 150.14948815088209,
+  "suprareglaj_procente": 0.015160291178194016
+}

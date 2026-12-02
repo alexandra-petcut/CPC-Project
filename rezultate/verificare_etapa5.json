@@ -1,0 +1,20 @@
+{
+  "evacuare_C": {
+    "status": "PASS",
+    "deviatie_maxima_cm": 0.53467726144224059,
+    "timp_rejectare_2procente_s": 757.00000000009948,
+    "nivel_final_cm": 12.999508450169479,
+    "comanda_finala_V": 6.179362008408984,
+    "debit_intrare_final": 39.661314967671061,
+    "debit_iesire_final": 39.660314200350292
+  },
+  "alimentare_k": {
+    "status": "PASS",
+    "deviatie_maxima_cm": 0.29741982883366269,
+    "timp_rejectare_2procente_s": 738.11663920804779,
+    "nivel_final_cm": 12.999796317141167,
+    "comanda_finala_V": 5.8787914816218185,
+    "debit_intrare_final": 32.450145129828933,
+    "debit_iesire_final": 32.44970726660619
+  }
+}

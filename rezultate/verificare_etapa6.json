@@ -1,0 +1,18 @@
+{
+  "PI": {
+    "status": "PASS",
+    "abatere_maxima_cm": 0.53467726144224059,
+    "IAE_cm_s": 136.80075019319378,
+    "revenire_banda_0_01cm_s": 768.000000000102,
+    "nivel_final_cm": 12.999508450169479,
+    "comanda_finala_V": 6.179362008408984
+  },
+  "PI_FF": {
+    "status": "PASS",
+    "abatere_maxima_cm": 0.032104257061458696,
+    "IAE_cm_s": 8.1546135199003409,
+    "revenire_banda_0_01cm_s": 315.77209034279633,
+    "nivel_final_cm": 13.000023447572188,
+    "comanda_finala_V": 6.1793702851375993
+  }
+}

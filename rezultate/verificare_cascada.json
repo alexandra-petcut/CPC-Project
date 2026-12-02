@@ -1,0 +1,20 @@
+{
+  "PI": {
+    "status": "PASS",
+    "abatere_perturbatie_cm": 0.29732046515588806,
+    "nivel_final_cm": 12.998974117431372,
+    "timp_referinta_2procente_s": 150.5479291024628,
+    "comanda_maxima_V": 6.9924974898863352,
+    "comanda_finala_V": 5.8788132944370517
+  },
+  "Cascada": {
+    "status": "PASS",
+    "abatere_perturbatie_cm": 0.010905078174278771,
+    "nivel_final_cm": 12.999955237913246,
+    "timp_referinta_2procente_s": 160.39999999999898,
+    "comanda_maxima_V": 7.0407824290312124,
+    "comanda_finala_V": 5.8787828862059328
+  },
+  "pozitie_cascada": "0",
+  "pozitie_PI": "1"
+}

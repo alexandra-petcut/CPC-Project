@@ -1,0 +1,9 @@
+# MATLAB and Simulink generated files
+*.asv
+*.slxc
+*.slx.autosave
+/slprj/
+
+# Local scratch files, backups and tool dependencies
+/tmp/
+~$*
