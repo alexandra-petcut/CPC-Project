@@ -23,21 +23,22 @@ u_op = 5;                  % comanda initiala [V]
 h_op = 10.5;               % nivelul initial de echilibru [cm]
 q_op = 29.2;               % debitul initial de echilibru [cm^3/s]
 u_final = 5.5;             % comanda dupa treapta [V]
-h_final = 13.0108;         % nivelul final citit din grafic [cm]
+h_final = 13;         % nivelul final citit din grafic [cm]
 
 delta_u = u_final - u_op;
-delta_h = h_final - h_op;
+delta_h = h_final - h_op
 K_h = delta_h/delta_u;     % amplificare pentru nivelul in cm
-Kp_proces = K_h/3;         % includem traductorul de 1/3 V/cm
+Kp_proces = K_h/3         % includem traductorul de 1/3 V/cm
 
-h_63 = h_op + (1-exp(-1))*delta_h; % nivelul la 63.2% din variatia finala
+h_63 = h_op + 0.63*delta_h % nivelul la 63.2% din variatia finala
 t_treapta_id = 10;          % momentul aplicarii treptei [s]
 t_63 = 170;                 % momentul citit din grafic, rotunjit [s]
 Tp_proces = t_63 - t_treapta_id; % constanta de timp, aproximativ 160 s
 Hp = tf(Kp_proces, [Tp_proces 1])
 
 % Setarile pentru rularea manuala a testului de identificare in Simulink.
-h0 = h_op; q0 = q_op;
+h0 = h_op; 
+q0 = q_op;
 ua_initial = u_op;
 ua_final = u_final;
 t_step = t_treapta_id;
@@ -60,8 +61,14 @@ t_referinta = 10;           % momentul schimbarii referintei [s]
 % In CPC_PIModel, PID Controller este configurat PI, forma Parallel:
 % P = Kr, I = Ki, conditia initiala a integratorului = u_op (5 V).
 
-%% Etapa 5 - Perturbatii pe debite
-t_perturbatie = 500;        % momentul modificarii robinetului [s]
+%% Etapa 5.1 - Perturbatii pe debitul de iesire
+t_perturbatie = 250;        
+C_perturbat = 11;          % C_perturbat = C fara perturbatii
+                           % C_perturbat = 11 cu perturbatie
+
+
+%% Etapa 5.2 - Perturbatii pe debitul de intrare
+t_perturbatie = 250;        % momentul modificarii robinetului [s]
 C_perturbat = 11;           % test evacuare: C creste de la 9 la 11
 k_perturbat = k;            % alimentarea ramane nemodificata
 

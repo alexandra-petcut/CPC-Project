@@ -1,0 +1,9 @@
+{
+  "initial_level_cm": 10.5,
+  "final_level_cm": 13.000000244681026,
+  "settling_2percent_s": 149.94702586136964,
+  "max_command_V": 7.0010989899916165,
+  "final_command_V": 5.4979085374637862,
+  "max_difference_original_PI_cm": 1.3741896509600338E-11,
+  "constant_reference_max_error_cm": 0.0011842285975678379
+}

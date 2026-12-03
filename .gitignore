@@ -2,6 +2,7 @@
 *.asv
 *.slxc
 *.slx.autosave
+*.slx.r20*
 /slprj/
 
 # Local scratch files, backups and tool dependencies
